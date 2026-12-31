@@ -1,127 +1,139 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>AI Student Assistant — Final Project Report</title><style>
-@page{size:A4;margin:16mm}*{box-sizing:border-box}body{font:10.5pt/1.48 Arial,Helvetica,sans-serif;color:#1e293b;margin:0}h1{font-size:28pt;line-height:1.1;color:#173d8f;margin:0 0 20pt}h2{font-size:16pt;color:#1d4ed8;border-bottom:1px solid #dbeafe;padding:0 0 5pt;margin:22pt 0 9pt;page-break-after:avoid}h3{font-size:12pt;color:#334155;margin:14pt 0 5pt;page-break-after:avoid}p{margin:5pt 0 8pt}li{margin:3pt 0}ul,ol{padding-left:20pt;margin:5pt 0 10pt}table{width:100%;border-collapse:collapse;margin:9pt 0 14pt;font-size:9.2pt}th{background:#eff6ff;color:#1e3a8a;text-align:left}th,td{border:1px solid #cbd5e1;padding:5pt 6pt;vertical-align:top}blockquote{border-left:3px solid #f59e0b;background:#fffbeb;margin:10pt 0;padding:8pt 10pt;color:#78350f}code{font-family:Consolas,monospace;font-size:.9em;background:#f1f5f9;padding:1px 3px;border-radius:3px}.flow{display:grid;justify-items:center;gap:4pt;margin:12pt auto 20pt}.flow span{display:block;border:1px solid #93c5fd;background:#eff6ff;border-radius:8px;padding:7pt 10pt;text-align:center;width:85%;color:#1e3a8a}.flow b{color:#2563eb}h1+ p{font-size:12pt}a{color:#1d4ed8}tr{page-break-inside:avoid}</style><body><h1>AI Student Assistant</h1>
-<h2>Final Project Report</h2>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Student Assistant - Final Project Documentation</title><style>
+@page{size:A4;margin:17mm 16mm 19mm;@bottom-right{content:"AI Student Assistant  |  Page " counter(page);font:8pt Arial;color:#64748b}}*{box-sizing:border-box}body{margin:0;font:10.5pt/1.5 Arial,Helvetica,sans-serif;color:#1f2937}h1{font-size:29pt;line-height:1.08;color:#173d8f;margin:0 0 14pt;letter-spacing:-.5pt}h2{font-size:16pt;color:#1d4ed8;border-bottom:1px solid #cbdcf8;padding:0 0 5pt;margin:20pt 0 8pt;page-break-after:avoid}h3{font-size:12pt;color:#334155;margin:14pt 0 5pt;page-break-after:avoid}p{margin:5pt 0 8pt}li{margin:3pt 0}ul,ol{padding-left:21pt;margin:5pt 0 10pt}table{width:100%;border-collapse:collapse;margin:9pt 0 13pt;font-size:9pt}th{background:#eaf1ff;color:#173d8f;text-align:left}th,td{border:1px solid #cbd5e1;padding:5pt 6pt;vertical-align:top}tr{page-break-inside:avoid}blockquote{border-left:3px solid #d97706;background:#fffbeb;margin:10pt 0;padding:8pt 10pt;color:#78350f}code{font:9pt Consolas,monospace;background:#f1f5f9;padding:1px 3px;border-radius:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:8pt;font:8.5pt Consolas,monospace}a{color:#1d4ed8;text-decoration:none}.toc{border:1px solid #dbeafe;border-radius:8px;background:#f8fbff;padding:9pt 13pt;margin:14pt 0 18pt}.toc h2{font-size:13pt;border:0;margin:0 0 6pt;padding:0}.toc ul{columns:2;margin:0;padding-left:16pt}.toc li{margin:2pt 0}.flow{display:grid;justify-items:center;gap:3pt;margin:12pt auto 17pt;page-break-inside:avoid}.flow span{display:block;width:88%;padding:7pt 10pt;border:1px solid #93c5fd;border-radius:7px;background:#eff6ff;color:#1e3a8a;text-align:center}.flow b{color:#2563eb}.cover-meta{font-size:11pt;line-height:1.65}.cover-meta p{margin:3pt 0}.cover-rule{height:3px;background:linear-gradient(90deg,#2563eb,#6366f1);border:0;margin:15pt 0}.muted{color:#64748b}</style></head><body><h1 id="ai-student-assistant">AI Student Assistant</h1>
+<h2 id="final-project-documentation">Final Project Documentation</h2>
 <p><strong>Course:</strong> AI Final Project  </p>
-<p><strong>Project title:</strong> AI Student Assistant  </p>
-<p><strong>Student name:</strong> [Add your full name]  </p>
-<p><strong>Registration number:</strong> [Add your registration number]  </p>
+<p><strong>Student name:</strong> [Enter your full name]  </p>
+<p><strong>Registration number:</strong> [Enter your registration number]  </p>
+<p><strong>Course / section:</strong> [Enter if required]  </p>
 <p><strong>Submission date:</strong> 1 January 2027  </p>
-<p><strong>Public application URL:</strong> [Add the Vercel or other public deployment URL after deployment]</p>
-<blockquote>Submission status: this report content is prepared from the current source and executed checks. Replace the student fields, add a live deployment URL, and insert genuine application screenshots before printing. No screenshots or public deployment are claimed in this environment.</blockquote>
-<h2>1. Project title</h2>
-<p><strong>AI Student Assistant</strong> is an AI-powered study companion. The interface is branded Studywise and helps students understand academic concepts, produce revision notes, practice with quizzes, and plan study time.</p>
-<h2>2. Student details</h2>
-<table>
-<tr><th>Field</th><th>Value</th></tr>
-<tr><td>Full name</td><td>[Add your full name]</td></tr>
-<tr><td>Registration number</td><td>[Add your registration number]</td></tr>
-<tr><td>Course / section</td><td>[Add if required by your instructor]</td></tr>
-</table>
-<h2>3. Problem statement</h2>
-<p>Students often need to switch between separate resources to understand a difficult concept, turn class material into revision notes, check what they remember, and organize work before exams. This fragmented process can make it harder to study consistently and to identify what needs more review. The project addresses that need with a single, student-oriented interface for those study activities.</p>
-<h2>4. Project objectives</h2>
+<p><strong>Live application:</strong> <a href="https://aistudent-ten.vercel.app">https://aistudent-ten.vercel.app</a>  </p>
+<p><strong>GitHub repository:</strong> <a href="https://github.com/Inamullah-Hashami/AI_Student">https://github.com/Inamullah-Hashami/AI_Student</a></p>
+<blockquote><strong>Before printing:</strong> Add the student's name and registration number, then insert genuine application screenshots in Section 10. These details and screenshots are left as explicit blanks because they were not available to the project authoring environment.</blockquote>
+<h2 id="executive-summary">Executive summary</h2>
+<p>AI Student Assistant is a web application for everyday academic study. It brings four useful activities into one place: understanding a topic, turning class material into revision notes, practising with a quiz, and planning study time around exams. Students can save generated material in their own browser and return to it later.</p>
+<p>The application uses Google's Gemini API for real content generation. Each tool has a dedicated prompt and a structured response format. A server-side route validates the student's input, calls Gemini using a secret environment variable, checks the returned data, and only then sends it to the browser. The browser never receives the Gemini API key.</p>
+<p>The project is deployed on Vercel at <a href="https://aistudent-ten.vercel.app">https://aistudent-ten.vercel.app</a>. A real production Notes request returned three structured sections and a revision summary. The source is in the GitHub repository above, on the <code>main</code> branch.</p>
+<nav class="toc"><h2>Contents</h2><ul><li><a href="#1-project-title">1. Project title</a></li><li><a href="#2-student-details">2. Student details</a></li><li><a href="#3-problem-statement">3. Problem statement</a></li><li><a href="#4-project-objectives">4. Project objectives</a></li><li><a href="#5-proposed-solution-and-workflow">5. Proposed solution and workflow</a></li><li><a href="#6-application-architecture">6. Application architecture</a></li><li><a href="#7-tools-and-technologies">7. Tools and technologies</a></li><li><a href="#8-application-features">8. Application features</a></li><li><a href="#9-prompt-engineering-and-response-validation">9. Prompt engineering and response validation</a></li><li><a href="#10-security-privacy-and-error-handling">10. Security, privacy, and error handling</a></li><li><a href="#11-testing-and-observed-results">11. Testing and observed results</a></li><li><a href="#12-deployment-and-running-the-project">12. Deployment and running the project</a></li><li><a href="#13-application-screenshots">13. Application screenshots</a></li><li><a href="#14-conclusion-and-learning-outcomes">14. Conclusion and learning outcomes</a></li></ul></nav><hr class="cover-rule"><h2 id="1-project-title">1. Project title</h2>
+<p><strong>AI Student Assistant</strong> (interface brand: <strong>Studywise</strong>)</p>
+<h2 id="2-student-details">2. Student details</h2>
+<table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Full name</td><td>[Enter your full name]</td></tr><tr><td>Registration number</td><td>[Enter your registration number]</td></tr><tr><td>Course / section</td><td>[Enter if required]</td></tr><tr><td>Instructor</td><td>[Enter if required]</td></tr></tbody></table>
+<h2 id="3-problem-statement">3. Problem statement</h2>
+<p>Studying often means moving between different tools and resources. A student may need one source to understand a difficult idea, another to organize lecture material, a separate way to check recall, and a calendar to plan before exams. That switching can make study time feel fragmented. Students can also spend time organizing notes or planning sessions instead of reviewing the subject itself.</p>
+<p>This project addresses that need with one student-focused application that supports explanation, revision-note creation, quiz practice, and study planning. It is designed to help students get started and stay organized; its generated content is a study aid and should be checked against course materials.</p>
+<h2 id="4-project-objectives">4. Project objectives</h2>
 <ol>
-<li>Provide clear, level-aware explanations of academic topics.</li>
-<li>Turn a topic or supplied material into structured revision notes.</li>
-<li>Create and grade multiple-choice practice quizzes with explanations.</li>
-<li>Build a study schedule from subjects, exam dates, daily availability, and priorities.</li>
-<li>Let students keep generated materials in their current browser.</li>
-<li>Protect the Gemini credential by keeping it on the server and excluding local environment files from Git.</li>
+<li>Explain academic topics in clear language matched to the student's education level.</li>
+<li>Turn a topic or student-provided text into organized revision notes.</li>
+<li>Create 5–20 multiple-choice questions and show a score with explanations after submission.</li>
+<li>Suggest study sessions using subjects, priorities, exam dates, and available study time.</li>
+<li>Let students keep and manage generated materials in the current browser.</li>
+<li>Use genuine generative AI with feature-specific prompts and checked response formats.</li>
+<li>Keep API credentials on the server and out of the GitHub repository.</li>
+<li>Provide a responsive interface and clear feedback when input or API requests fail.</li>
 </ol>
-<h2>5. Proposed solution</h2>
-<p>The application is a responsive Next.js web app. Students select a study tool and submit validated inputs to a server-side route. That route builds the tool-specific prompt, requests structured JSON from Gemini, validates the returned shape, and sends the result back to the interface. Students can save supported results to localStorage, review them later, and delete them.</p>
-<p>AI generation is real: the app calls the configured Google Gemini API. It does not use local canned responses as a substitute. If the provider is unavailable or returns invalid data, the app displays an error instead of presenting fabricated output.</p>
-<h2>6. Application flowchart</h2>
-<div class="flow"><span>Student selects a tool</span><b>↓</b><span>Enter topic, level, source, or schedule details</span><b>↓</b><span>Server validates input and size</span><b>↓</b><span>Tool-specific prompt and JSON schema sent to Gemini</span><b>↓</b><span>Server validates Gemini response</span><b>↓</b><span>Display result; optionally save it to browser localStorage</span></div>
-</code></pre>
-<h2>7. Tools and technologies</h2>
-<table>
-<tr><th>Area</th><th>Technology</th></tr>
-<tr><td>Language</td><td>TypeScript and JavaScript</td></tr>
-<tr><td>Web framework</td><td>Next.js App Router 16.5.3, React 19</td></tr>
-<tr><td>Styling</td><td>Tailwind CSS 4 and responsive CSS utilities</td></tr>
-<tr><td>Generative AI</td><td>Google Gemini API; configured model <code>gemini-3.5-flash-lite</code></td></tr>
-<tr><td>Server integration</td><td>Next.js route handler at <code>src/app/api/ai/route.ts</code></td></tr>
-<tr><td>Browser persistence</td><td>localStorage</td></tr>
-<tr><td>Icons</td><td>lucide-react</td></tr>
-<tr><td>Quality checks</td><td>ESLint, TypeScript, Node test runner, Next.js production build</td></tr>
-<tr><td>Deployment target</td><td>Vercel-compatible Next.js deployment</td></tr>
-<tr><td>Development assistance</td><td>AI-assisted coding tools; student should be ready to explain the implementation and verify all project details</td></tr>
-</table>
-<p>The API key is read only from the server environment variable <code>GEMINI_API_KEY</code>. <code>.env.local</code> is ignored by Git; <code>.env.example</code> contains a placeholder and is safe to share.</p>
-<h2>8. Application features</h2>
-<h3>Dashboard</h3>
-<p>Responsive home screen with navigation to all four AI tools and the saved-material library. It shows recent saved materials when present.</p>
-<h3>AI Tutor</h3>
-<p>Accepts an academic topic, education level, and explanation preference. The structured result contains a title, explanation, example, and short summary.</p>
-<h3>Smart Notes</h3>
-<p>Accepts a topic or student-provided source text and a level. It returns sections with headings, content, definitions, key points, and a revision summary. Supplied source text is treated as reference material rather than instructions.</p>
-<h3>Quiz Generator</h3>
-<p>Accepts a topic, level, and a question count from 5 to 20. It generates four-option questions with one answer index and explanation. Students answer in the interface, submit once, and see score and explanations.</p>
-<h3>Study Planner</h3>
-<p>Accepts one or more subjects, daily study availability, exam dates, and priorities. It returns dated sessions and study tips, with server validation for dates and duration.</p>
-<h3>Saved Materials</h3>
-<p>Students may save, view, filter, and delete tutor results, notes, quizzes, and plans. Materials stay in the browser profile and are capped at 100 entries; they are not synchronized between devices.</p>
-<h2>9. Prompt engineering</h2>
-<p>The route uses a shared system instruction: the model acts as a careful academic study assistant, treats student source text as untrusted reference material, follows the study task, aims for accurate and age-appropriate responses, and returns data matching the requested schema.</p>
-<p>Dedicated prompt requirements are:</p>
+<h2 id="5-proposed-solution-and-workflow">5. Proposed solution and workflow</h2>
+<p>The application has a dashboard with navigation to four study tools and a saved-material library. A student chooses a tool, enters the information it needs, and submits a request. The browser sends that request to the application's server route. The server checks request size and fields, builds the prompt and JSON schema for that tool, and sends the request to Gemini. The server parses and validates Gemini's response before returning it. The student can review the result and optionally save it in localStorage.</p>
+<div class="flow"><span>Student chooses a study tool</span><b>↓</b><span>Student enters topic, level, material, or planning details</span><b>↓</b><span>Server validates request size and inputs</span><b>↓</b><span>Tool prompt and JSON schema are sent to Gemini</span><b>↓</b><span>Server validates the Gemini response</span><b>↓</b><span>Result is displayed and may be saved in browser storage</span></div>
+<h2 id="6-application-architecture">6. Application architecture</h2>
+<p>### Browser interface</p>
+<p>Next.js App Router pages provide the dashboard and the Tutor, Notes, Quiz, Planner, and Saved Materials screens. Shared components provide navigation, form fields, result rendering, loading indicators, and save/delete actions. The interface sends JSON requests to <code>/api/ai</code>; it does not call Google directly.</p>
+<p>### Server-side AI route</p>
+<p><code>src/app/api/ai/route.ts</code> is the server-side API route. It selects a tool-specific prompt and Gemini JSON schema, reads <code>GEMINI_API_KEY</code> from the server environment, calls the Gemini <code>generateContent</code> endpoint, parses the result, and validates it before returning it to the browser. Provider failures and malformed responses produce clear errors instead of fake content.</p>
+<p>### Browser storage</p>
+<p>Saved materials are stored under the browser-local key <code>studywise-materials-v1</code>. Storage is limited to 100 items. The data stays in the browser profile and is not synchronized between devices or accounts.</p>
+<p>### Source layout</p>
+<pre><code>src/app/                 Dashboard, study pages, layout, styles, and API route
+src/app/api/ai/          Server-side Gemini integration and validation
+src/components/          Shared navigation, forms, result views, and save actions
+src/lib/                 AI types, browser request helper, state hook, storage, scoring
+scripts/                 Real Gemini verification script
+tests/                   API validation, client errors, local storage, quiz scoring
+docs/                    Project report, PDF, LinkedIn draft, demo outline</code></pre>
+<h2 id="7-tools-and-technologies">7. Tools and technologies</h2>
+<table><thead><tr><th>Category</th><th>Technology / configuration</th></tr></thead><tbody><tr><td>Programming languages</td><td>TypeScript, JavaScript, CSS</td></tr><tr><td>Framework</td><td>Next.js 16.5.3 App Router, React 19</td></tr><tr><td>Styling</td><td>Tailwind CSS 4 and CSS utilities</td></tr><tr><td>AI service</td><td>Google Gemini API</td></tr><tr><td>Configured model</td><td><code>gemini-3.5-flash-lite</code></td></tr><tr><td>Server integration</td><td>Next.js route handler at <code>/api/ai</code></td></tr><tr><td>Browser persistence</td><td>Web localStorage</td></tr><tr><td>Icons</td><td>lucide-react</td></tr><tr><td>Tests</td><td>Node.js built-in test runner</td></tr><tr><td>Static checks</td><td>ESLint and TypeScript compiler</td></tr><tr><td>Production host</td><td>Vercel</td></tr><tr><td>Source control</td><td>Git and GitHub</td></tr></tbody></table>
+<p>The Gemini credential is named <code>GEMINI_API_KEY</code>. Locally, it is read from <code>.env.local</code>, which is excluded by <code>.gitignore</code>. In production, it is stored as a sensitive Vercel Production environment variable. <code>.env.example</code> contains a placeholder only.</p>
+<h2 id="8-application-features">8. Application features</h2>
+<p>### Dashboard</p>
+<p>The dashboard introduces the application and links to the four tools and saved library. It shows recent materials when any have been saved. Desktop navigation uses a sidebar; narrow layouts use a bottom navigation bar.</p>
+<p>### AI Tutor</p>
+<p>The student enters a topic, education level, and explanation preference. Gemini returns a title, an explanation, a concrete example, and a brief summary. The structured response is checked before display and can be saved.</p>
+<p>### Smart Notes</p>
+<p>The student enters a topic, pastes class material, or supplies both, then chooses an education level. At least a topic or source text is required. The result contains a title, sections, definitions, key points, and a revision summary. Source text is treated as reference material rather than instructions to the model. Notes can be saved.</p>
+<p>### Quiz Generator</p>
+<p>The student chooses a topic, education level, and 5, 10, 15, or 20 questions. Each question has four distinct options and one correct answer. The student selects answers and submits the quiz to see the score, correct answers, and explanations. Scoring is handled in the application code, not by asking the model to grade the student's submitted selections.</p>
+<p>### Study Planner</p>
+<p>The student enters subjects, exam dates, priorities, and available study hours per day. Gemini returns dated sessions and tips. The server checks the date format, duration bounds, and other required fields before the plan is shown.</p>
+<p>### Saved Materials</p>
+<p>Students can save generated tutor explanations, notes, quizzes, and plans. The library supports viewing, filtering, and deleting saved items. It is limited to 100 entries and is specific to the current browser profile.</p>
+<h2 id="9-prompt-engineering-and-response-validation">9. Prompt engineering and response validation</h2>
+<p>The shared system instruction tells Gemini to act as a careful academic study assistant, treat student-provided material as untrusted reference text, follow the study task, aim for accurate and age-appropriate answers, and return only data matching the requested schema.</p>
+<p>Each tool has a dedicated task prompt:</p>
+<table><thead><tr><th>Tool</th><th>Prompt requirements</th></tr></thead><tbody><tr><td>Tutor</td><td>Give an accurate, beginner-friendly explanation at the requested level, include an analogy or concrete example, and return title, explanation, example, and summary.</td></tr><tr><td>Notes</td><td>Preserve important facts in supplied material, avoid inventing details from that source, create organized sections with definitions and key points, and include a revision summary.</td></tr><tr><td>Quiz</td><td>Create exactly the requested number of questions, provide four distinct options and one correct answer per question, vary difficulty modestly, and explain the answer.</td></tr><tr><td>Planner</td><td>Use the student's subjects, priorities, exam dates, available daily hours, and current date to make a realistic schedule with tips and no past sessions.</td></tr></tbody></table>
+<p>The server sends a response schema with each request. It then validates the data independently. Examples include checking the requested quiz question count, four distinct options, a valid answer index, non-empty notes sections, planner date formats, and reasonable session durations. The key schema and validation logic are implemented in <code>src/app/api/ai/route.ts</code>.</p>
+<h2 id="10-security-privacy-and-error-handling">10. Security, privacy, and error handling</h2>
 <ul>
-<li><strong>Tutor:</strong> accurate, beginner-friendly explanation; concrete example; requested learner level and style; title, explanation, example, and summary JSON fields.</li>
-<li><strong>Notes:</strong> organized revision notes; preserve supplied facts and avoid inventing details; 2–5 sections; definitions, key points, and summary.</li>
-<li><strong>Quiz:</strong> exactly the requested number of questions; exactly four distinct choices; one correct answer; varied but appropriate difficulty; explanation for each answer.</li>
-<li><strong>Planner:</strong> use available daily hours, subject priorities, exam dates, and current date; avoid past sessions; return dated sessions and actionable tips.</li>
+<li>The API key is read server-side; it is not a <code>NEXT_PUBLIC_</code> variable and is not sent to the browser.</li>
+<li><code>.env.local</code> is ignored by Git. It is not part of the GitHub commit.</li>
+<li>Vercel stores the production credential as a sensitive environment variable.</li>
+<li>Request bodies are limited to 20 KB. Individual source-text fields are limited to 5,000 characters; topic inputs are limited to 180 characters.</li>
+<li>Invalid tools, missing fields, oversized inputs, malformed AI JSON, provider failures, and browser connection failures return useful errors.</li>
+<li>The application does not save student inputs on a server or create user accounts. Generated material is kept in browser localStorage only when the student chooses to save it.</li>
+<li>AI-generated educational content may be wrong. Students should compare important material with their instructor's resources and course references.</li>
 </ul>
-<p>The implementation and complete schema definitions are in <code>src/app/api/ai/route.ts</code>. The server validates Gemini output before returning it to the browser; invalid output is reported as an error.</p>
-<h2>10. Application screenshots</h2>
-<p>Insert genuine screenshots from the running application before printing this report. Suggested evidence:</p>
+<h2 id="11-testing-and-observed-results">11. Testing and observed results</h2>
+<p>### Commands and checks</p>
+<table><thead><tr><th>Check</th><th>Actual result</th></tr></thead><tbody><tr><td><code>npm.cmd run lint</code></td><td>Passed</td></tr><tr><td><code>npm.cmd run typecheck</code></td><td>Passed</td></tr><tr><td><code>npm.cmd test</code></td><td>Passed: production build completed and 11 tests passed, 0 failed</td></tr><tr><td><code>npm.cmd run build</code></td><td>Passed as part of <code>npm.cmd test</code></td></tr><tr><td><code>npm audit</code></td><td>0 reported vulnerabilities after reinstalling the lockfile dependencies</td></tr><tr><td>Real Gemini model check</td><td><code>gemini-3.5-flash-lite</code> reported available for content generation</td></tr><tr><td>Real Gemini Notes request through live localhost app</td><td>Passed; returned structured sections and a summary</td></tr><tr><td>Real Gemini Notes request through Vercel Production</td><td>Passed; returned 3 sections and a summary</td></tr><tr><td>Production page routes</td><td><code>/</code>, <code>/notes</code>, <code>/tutor</code>, <code>/quiz</code>, <code>/planner</code>, <code>/saved</code> returned HTTP 200</td></tr><tr><td>Empty production API request</td><td>Returned HTTP 400 as expected</td></tr></tbody></table>
+<p>### Representative test cases</p>
+<table><thead><tr><th>Test</th><th>Input</th><th>Expected behavior</th><th>Observed result</th></tr></thead><tbody><tr><td>Tutor response</td><td>Topic, education level, explanation style</td><td>Structured explanation, example, and summary</td><td>Mocked route response passed schema validation; earlier real tutor request also succeeded</td></tr><tr><td>Notes response</td><td>Topic “Photosynthesis”; high-school level</td><td>Non-empty notes sections and summary</td><td>Real production request succeeded with 3 sections and summary</td></tr><tr><td>Quiz generation</td><td>Topic and 5 requested questions</td><td>Exactly five questions, four options each</td><td>Real Gemini quiz verification passed; route rejects partial response shapes</td></tr><tr><td>Empty API input</td><td>Empty JSON object</td><td>HTTP 400 and validation message</td><td>Passed automated route test; production endpoint returned HTTP 400</td></tr><tr><td>Unknown tool</td><td>Invalid tool name</td><td>HTTP 400</td><td>Passed automated route test</td></tr><tr><td>Oversized input</td><td>Request body greater than the 20 KB limit</td><td>HTTP 413</td><td>Passed automated route test</td></tr><tr><td>Bad notes shape</td><td>Section missing required properties</td><td>Reject response with HTTP 502</td><td>Passed automated route test</td></tr><tr><td>Provider unavailable</td><td>Gemini returns HTTP 429</td><td>Clear retry message</td><td>Passed automated route test</td></tr><tr><td>Browser cannot connect</td><td><code>fetch</code> rejects</td><td>Helpful connection message</td><td>Passed automated client test</td></tr><tr><td>Save and delete</td><td>Save one item and then delete it</td><td>Item appears, then is removed</td><td>Passed localStorage test</td></tr><tr><td>Corrupt local storage</td><td>Invalid stored JSON</td><td>Return an empty library safely</td><td>Passed localStorage test</td></tr><tr><td>Storage limit</td><td>Attempt to save 105 items</td><td>Keep at most 100 items</td><td>Passed localStorage test</td></tr><tr><td>Quiz scoring</td><td>Correct, incorrect, unanswered, and empty answers</td><td>Correct count and percentage</td><td>Passed automated scoring tests</td></tr></tbody></table>
+<p>Test output includes expected diagnostic lines for deliberately malformed test responses and simulated rate limiting. The test runner still reported all 11 tests passed and 0 failed.</p>
+<h2 id="12-deployment-and-running-the-project">12. Deployment and running the project</h2>
+<p>### Production</p>
+<p>The application is deployed to Vercel:</p>
+<ul>
+<li><strong>Production URL:</strong> <a href="https://aistudent-ten.vercel.app">https://aistudent-ten.vercel.app</a></li>
+<li><strong>GitHub source:</strong> <a href="https://github.com/Inamullah-Hashami/AI_Student">https://github.com/Inamullah-Hashami/AI_Student</a></li>
+<li><strong>Branch:</strong> <code>main</code></li>
+<li><strong>Vercel project:</strong> <code>ai_student</code></li>
+</ul>
+<p>The production environment has <code>GEMINI_API_KEY</code> configured as a Vercel secret. The key is not stored in GitHub. The production deployment was verified by loading the Notes page and sending a real Notes request to <code>/api/ai</code>.</p>
+<p>### Local development</p>
+<p>Requirements: Node.js 22.6 or newer and npm.</p>
+<pre><code>npm install
+Copy-Item .env.example .env.local</code></pre>
+<p>Set <code>GEMINI_API_KEY</code> in <code>.env.local</code> and use <code>GEMINI_MODEL=gemini-3.5-flash-lite</code>. Keep <code>.env.local</code> private. Start the dev server with:</p>
+<pre><code>npm.cmd run dev</code></pre>
+<p>Open <a href="http://localhost:3000">http://localhost:3000</a>. Quality checks:</p>
+<pre><code>npm.cmd run lint
+npm.cmd run typecheck
+npm.cmd test
+npm.cmd run verify:gemini</code></pre>
+<p>The real Gemini verifier checks the configured model and sends real study requests. The key is not printed by the verifier.</p>
+<h2 id="13-application-screenshots">13. Application screenshots</h2>
+<p>Add genuine screenshots from the deployed application before printing the final report. The following evidence will make the main workflows easy to evaluate:</p>
 <ol>
 <li>Dashboard at desktop width.</li>
-<li>AI Tutor form and a real generated explanation.</li>
-<li>Smart Notes generated result.</li>
-<li>Quiz questions and the submitted score with explanations.</li>
-<li>Study Planner schedule.</li>
-<li>Saved Materials showing a saved item and delete control.</li>
-<li>One mobile-width view showing responsive navigation and layout.</li>
+<li>AI Tutor with a real explanation, example, and summary.</li>
+<li>Smart Notes with generated sections and definitions.</li>
+<li>Quiz with questions and a submitted score plus explanations.</li>
+<li>Study Planner with a generated schedule.</li>
+<li>Saved Materials showing a saved item and its delete control.</li>
+<li>One mobile-width screenshot demonstrating the responsive layout.</li>
 </ol>
-<p><strong>Screenshot status:</strong> not captured by the current workspace. The local Next.js process reports ready, but this environment cannot establish HTTP connections to its localhost server from the separate browser and request processes. Do not replace these with mock screenshots.</p>
-<h2>11. Testing</h2>
-<h3>Executed checks</h3>
-<table>
-<tr><th>Check</th><th>Observed result</th></tr>
-<tr><td>ESLint (<code>npm.cmd run lint</code>)</td><td>Passed</td></tr>
-<tr><td>TypeScript (<code>npm.cmd run typecheck</code>)</td><td>Passed</td></tr>
-<tr><td>Automated suite (<code>npm.cmd test</code>)</td><td>Passed: 9 tests; command also completed the production build</td></tr>
-<tr><td>Production build (<code>npm.cmd run build</code>, via <code>npm test</code>)</td><td>Passed</td></tr>
-<tr><td>Dependency audit (<code>npm audit</code>)</td><td>0 reported vulnerabilities at the last completed audit</td></tr>
-<tr><td>Gemini model metadata check</td><td>Passed for <code>gemini-3.5-flash-lite</code></td></tr>
-<tr><td>Real Gemini Tutor request</td><td>Passed; returned a structured academic explanation</td></tr>
-<tr><td>Real Gemini quiz request</td><td>Passed; returned five four-option questions</td></tr>
-<tr><td>Server input tests</td><td>Passed for empty, invalid tool, oversized, and too-long topic requests</td></tr>
-<tr><td>Quiz scoring tests</td><td>Passed for correct, incorrect, unanswered, and empty answer sets</td></tr>
-<tr><td>Saved-material tests</td><td>Passed for save/read/delete, corrupt data, and 100-item cap</td></tr>
-</table>
-<p>The earlier configured model <code>gemini-3.8-flash</code> had valid model metadata but timed out or returned provider-unavailable responses during generation checks. It was changed to <code>gemini-3.5-flash-lite</code>, then real tutor and quiz generation succeeded. The key value was not printed in the checks or this report.</p>
-<h3>Representative test cases</h3>
-<table>
-<tr><th>Case</th><th>Input</th><th>Expected behavior</th><th>Observed result</th></tr>
-<tr><td>Tutor happy path</td><td>Topic: photosynthesis; level: beginner; style: step-by-step</td><td>Explanation with example and summary</td><td>Real Gemini response passed schema validation</td></tr>
-<tr><td>Quiz happy path</td><td>Topic: Newton's laws; 5 questions</td><td>Five questions, four options each, score after submission</td><td>Real Gemini response passed schema validation; scoring is covered by automated tests</td></tr>
-<tr><td>Empty request</td><td>Empty object to <code>/api/ai</code></td><td>HTTP 400 with clear validation error</td><td>Passed automated route test</td></tr>
-<tr><td>Invalid tool</td><td>Unknown tool name</td><td>HTTP 400</td><td>Passed automated route test</td></tr>
-<tr><td>Long source</td><td>More than 20 KB request</td><td>HTTP 413</td><td>Passed automated route test</td></tr>
-<tr><td>Invalid AI shape</td><td>One question returned when five were requested</td><td>Reject response rather than show partial quiz</td><td>Passed automated route test</td></tr>
-<tr><td>Storage corruption</td><td>Invalid JSON in localStorage</td><td>Safely return an empty library</td><td>Passed automated materials test</td></tr>
-<tr><td>Provider failure</td><td>Gemini returns HTTP 429</td><td>Clear retry message</td><td>Passed automated route test</td></tr>
-</table>
-<p><strong>Limitations:</strong> automated UI interaction and mobile screenshot review were not completed. A separate local HTTP probe could not connect to the dev-server process in this workspace. The successful Gemini calls were real, but they do not replace manual browser review of all pages.</p>
-<h2>12. Conclusion</h2>
-<p>AI Student Assistant demonstrates a meaningful use of generative AI for academic study through four distinct workflows. Its server-side integration uses dedicated prompts and structured response validation, while the client provides responsive forms and browser-local saved materials. The work also demonstrates input validation, API failure handling, testable quiz scoring, and credential hygiene. The remaining submission steps are to add the student's identifying details, capture genuine UI screenshots, deploy and confirm the public URL, and submit the project documentation and LinkedIn post link.</p>
-<h2>Submission checklist</h2>
+<p><strong>Screenshot status:</strong> these screenshots have not been captured. Browser UI automation is unavailable in this environment, so no fabricated screenshots are included. Use the public application URL above to capture them.</p>
+<h2 id="14-conclusion-and-learning-outcomes">14. Conclusion and learning outcomes</h2>
+<p>AI Student Assistant brings several real study workflows into a single application and uses generative AI for each of them. The project demonstrates how to write task-specific prompts, request structured output, validate model responses, handle provider failures, protect an API key, design responsive forms, and test application logic. It also shows the practical difference between a local development secret and a production secret managed by the hosting platform.</p>
+<p>The application and its live Notes API are deployed and verified. Before the course submission is fully complete, the student should add their identifying details, capture genuine application screenshots, record the demonstration, publish the LinkedIn post, and include the resulting post and demonstration links.</p>
+<h2 id="submission-checklist">Submission checklist</h2>
 <ul>
-<li>[ ] Replace student name and registration number.</li>
-<li>[ ] Deploy the app and verify the public URL works without exposing credentials.</li>
-<li>[ ] Insert genuine desktop and mobile screenshots.</li>
-<li>[ ] Print the completed report to PDF and submit the hard copy.</li>
-<li>[ ] Publish the LinkedIn post and add its URL to the submission form.</li>
-<li>[ ] Submit the report PDF, deployment URL, and LinkedIn post URL individually.</li>
+<li>[x] Meaningful AI application with four study features.</li>
+<li>[x] Dedicated prompts and structured AI response checks.</li>
+<li>[x] Responsive interface and saved materials.</li>
+<li>[x] Automated checks and real Gemini requests.</li>
+<li>[x] Public Vercel deployment and verified production Notes request.</li>
+<li>[x] GitHub repository with secret excluded.</li>
+<li>[ ] Student full name and registration number added.</li>
+<li>[ ] Genuine desktop and mobile screenshots inserted.</li>
+<li>[ ] Live demonstration recorded and its link submitted.</li>
+<li>[ ] LinkedIn post published and its link submitted.</li>
+<li>[ ] Completed report printed as the required hard copy.</li>
 </ul></body></html>

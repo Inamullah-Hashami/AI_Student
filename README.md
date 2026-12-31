@@ -1,5 +1,7 @@
 # AI Student Assistant
 
+**Live on Vercel:** <https://aistudent-ten.vercel.app>
+
 A responsive academic study companion built with Next.js, TypeScript, Tailwind CSS, and Google's Gemini API. Students can get explanations, make structured notes, practice quizzes, and plan study sessions. Saved materials stay in the current browser.
 
 ## Requirements
@@ -77,7 +79,7 @@ Import the repository into Vercel and add `GEMINI_API_KEY` (and optionally `GEMI
 ## AI Final Project submission materials
 
 - `docs/FINAL_PROJECT_REPORT.md` is the editable assignment report covering the required sections, architecture flow, prompts, and executed checks.
-- `docs/AI-Student-Assistant-Project-Report-DRAFT.pdf` is a print-ready report draft. Replace the student details and public URL, and add genuine desktop/mobile application screenshots before printing.
+- `docs/AI-Student-Assistant-Project-Report.pdf` is the formatted project report. Add the student details and genuine desktop/mobile application screenshots before printing the hard copy.
 - `docs/LINKEDIN_POST_DRAFT.md` contains a post draft. Publish it from the student's account and submit the resulting post URL.
 - `docs/DEMO_SCRIPT.md` is a recording outline for the required live demonstration; it is not a recorded video.
 

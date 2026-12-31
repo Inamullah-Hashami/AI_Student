@@ -6,7 +6,7 @@ Students can ask for clear explanations of academic topics, turn topics or class
 
 I built the application with Next.js, TypeScript, Tailwind CSS, and the Gemini API. This project helped me practice prompt engineering, server-side API integration, response validation, secure credential handling, responsive UI design, and automated testing.
 
-Try the project: **[insert the verified public deployment URL]**
+Try the project: **https://aistudent-ten.vercel.app**
 
 #ArtificialIntelligence #GenerativeAI #StudentProject #WebDevelopment #EducationTechnology
 

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #17233f;
+  --muted: #77829a;
+  --line: #e9edf5;
+  --blue: #4169e1;
+  --blue-dark: #3154c9;
+  --canvas: #f8f9fc;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+button, a { -webkit-tap-highlight-color: transparent; }
+.sidebar-link { transition: color .18s ease, background .18s ease; }
+.sidebar-link:hover { background: #f2f5ff; color: #3154c9; }
+.soft-shadow { box-shadow: 0 12px 35px rgba(39, 58, 107, .06); }

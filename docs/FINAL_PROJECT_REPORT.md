@@ -2,7 +2,7 @@
 ## Final Project Documentation
 
 **Course:** AI Final Project  
-**Student name:** [Enter your full name]  
+**Student name:** Inam Ullah Safi  
 **Registration number:** [Enter your registration number]  
 **Course / section:** [Enter if required]  
 **Submission date:** 1 January 2027  
@@ -27,7 +27,7 @@ The project is deployed on Vercel at <https://aistudent-ten.vercel.app>. A real 
 
 | Field | Value |
 | --- | --- |
-| Full name | [Enter your full name] |
+| Full name | Inam Ullah Safi |
 | Registration number | [Enter your registration number] |
 | Course / section | [Enter if required] |
 | Instructor | [Enter if required] |
